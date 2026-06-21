@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" role="img" aria-label="Gold hoops with balletcore ribbon styling">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#fffaf5"/>
+      <stop offset=".55" stop-color="#ead4c0"/>
+      <stop offset="1" stop-color="#f4d4dc"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#8d5d61" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1200" fill="url(#bg)"/>
+  <path d="M0 310c162-60 270-22 404 48 120 62 234 98 396 38v804H0z" fill="#fffdfb" opacity=".5"/>
+  <g filter="url(#soft)">
+    <rect x="150" y="218" width="500" height="710" rx="250" fill="#fffaf5" opacity=".66"/>
+    <circle cx="315" cy="485" r="138" fill="none" stroke="#c89651" stroke-width="24"/>
+    <circle cx="498" cy="620" r="152" fill="none" stroke="#d4a35e" stroke-width="24"/>
+    <circle cx="315" cy="485" r="74" fill="none" stroke="#f6d3df" stroke-width="12"/>
+    <circle cx="498" cy="620" r="82" fill="none" stroke="#f6d3df" stroke-width="12"/>
+    <path d="M210 770c82-88 148-96 202-30 54-66 123-58 208 30-88-8-140 16-156 72-38-35-72-35-104 0-16-56-66-80-150-72z" fill="#c9728d" opacity=".74"/>
+    <path d="M376 742c-6 52 5 92 36 120 33-28 45-68 38-120" fill="none" stroke="#fff7f3" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <path d="M92 982c86-86 168-92 246-18" fill="none" stroke="#d9cef8" stroke-width="20" stroke-linecap="round" opacity=".55"/>
+  <circle cx="644" cy="188" r="24" fill="#fffdfb" opacity=".75"/>
+</svg>

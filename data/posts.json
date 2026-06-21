@@ -1,0 +1,113 @@
+[
+  {
+    "id": "8a977974-4ac7-4a89-b8a8-8f07231311e5",
+    "title": "Blush Pearl Layers for a Soft Morning Look",
+    "slug": "blush-pearl-layers-soft-morning-look",
+    "category": "jewelry",
+    "description": "A dreamy mix of pearl drops, dainty gold chains, and barely-there blush tones for an elegant everyday stack.",
+    "featuredImage": "/seed/jewelry-pearls.svg",
+    "featuredAlt": "Pearl and gold jewelry arranged on blush silk",
+    "gallery": [
+      "/seed/jewelry-pearls.svg",
+      "/seed/jewelry-gold.svg",
+      "/seed/jewelry-lavender.svg"
+    ],
+    "status": "published",
+    "publishAt": "2026-06-18T18:39",
+    "affiliateUrl": "",
+    "createdAt": "2026-06-18T18:39:02.350Z",
+    "updatedAt": "2026-06-18T18:39:02.350Z"
+  },
+  {
+    "id": "605f3de7-2988-4d5b-a176-6b5092569e87",
+    "title": "Lavender Satin Dress With Nude Accessories",
+    "slug": "lavender-satin-dress-nude-accessories",
+    "category": "dresses",
+    "description": "A graceful dress combination built around lavender satin, nude heels, a cream clutch, and soft gold accents.",
+    "featuredImage": "/seed/dress-lavender.svg",
+    "featuredAlt": "Lavender satin dress outfit combination",
+    "gallery": [
+      "/seed/dress-lavender.svg",
+      "/seed/dress-cream.svg",
+      "/seed/dress-blush.svg"
+    ],
+    "status": "published",
+    "publishAt": "2026-06-18T18:39",
+    "affiliateUrl": "",
+    "createdAt": "2026-06-18T18:39:02.350Z",
+    "updatedAt": "2026-06-18T18:39:02.350Z"
+  },
+  {
+    "id": "a7c79768-3de3-4f38-9145-9b1a5e3bdd28",
+    "title": "Cream Vanity Corner With Rose Glass Details",
+    "slug": "cream-vanity-corner-rose-glass-details",
+    "category": "decor",
+    "description": "A calm little home vignette with warm cream textures, rose glass, sculptural candles, and romantic storage trays.",
+    "featuredImage": "/seed/decor-vanity.svg",
+    "featuredAlt": "Cream vanity corner with rose glass decor",
+    "gallery": [
+      "/seed/decor-vanity.svg",
+      "/seed/decor-reading.svg",
+      "/seed/decor-table.svg"
+    ],
+    "status": "published",
+    "publishAt": "2026-06-18T18:39",
+    "affiliateUrl": "",
+    "createdAt": "2026-06-18T18:39:02.350Z",
+    "updatedAt": "2026-06-18T18:39:02.350Z"
+  },
+  {
+    "id": "02465730-e23b-4c6d-be46-eb531f9f76b4",
+    "title": "Gold Hoops With a Balletcore Bow Moment",
+    "slug": "gold-hoops-balletcore-bow-moment",
+    "category": "jewelry",
+    "description": "Tiny hoops, ribbon textures, and a soft glow that works with knits, linen, and romantic dress silhouettes.",
+    "featuredImage": "/seed/jewelry-gold.svg",
+    "featuredAlt": "Gold hoops with balletcore ribbon styling",
+    "gallery": [
+      "/seed/jewelry-gold.svg",
+      "/seed/jewelry-pearls.svg"
+    ],
+    "status": "published",
+    "publishAt": "2026-06-18T18:39",
+    "affiliateUrl": "",
+    "createdAt": "2026-06-18T18:39:02.350Z",
+    "updatedAt": "2026-06-18T18:39:02.350Z"
+  },
+  {
+    "id": "8bdf819b-ce1e-4469-b028-36c7415eaa87",
+    "title": "Cream Knit and Floral Midi Outfit Board",
+    "slug": "cream-knit-floral-midi-outfit-board",
+    "category": "dresses",
+    "description": "A cozy feminine outfit idea with a floral midi, soft knit cardigan, bow flats, and quiet luxury accessories.",
+    "featuredImage": "/seed/dress-cream.svg",
+    "featuredAlt": "Cream knit and floral midi dress outfit board",
+    "gallery": [
+      "/seed/dress-cream.svg",
+      "/seed/dress-blush.svg"
+    ],
+    "status": "published",
+    "publishAt": "2026-06-18T18:39",
+    "affiliateUrl": "",
+    "createdAt": "2026-06-18T18:39:02.350Z",
+    "updatedAt": "2026-06-18T18:39:02.350Z"
+  },
+  {
+    "id": "66e39e6a-fad0-4247-9168-f1a84924a6ad",
+    "title": "Soft Reading Nook With Lavender Touches",
+    "slug": "soft-reading-nook-lavender-touches",
+    "category": "decor",
+    "description": "A gentle home corner idea with layered cushions, warm lamp light, creamy books, and a hint of lavender.",
+    "featuredImage": "/seed/decor-reading.svg",
+    "featuredAlt": "Soft reading nook with lavender decor touches",
+    "gallery": [
+      "/seed/decor-reading.svg",
+      "/seed/decor-table.svg"
+    ],
+    "status": "published",
+    "publishAt": "2026-06-18T18:39",
+    "affiliateUrl": "",
+    "createdAt": "2026-06-18T18:39:02.350Z",
+    "updatedAt": "2026-06-18T18:39:02.350Z"
+  }
+]

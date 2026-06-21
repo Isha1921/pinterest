@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" role="img" aria-label="Lavender gemstone jewelry on cream linen">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#fffdf9"/>
+      <stop offset=".45" stop-color="#ded3f8"/>
+      <stop offset="1" stop-color="#f8d8e2"/>
+    </linearGradient>
+    <linearGradient id="gem" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f4f0ff"/>
+      <stop offset=".45" stop-color="#b8a5e8"/>
+      <stop offset="1" stop-color="#8d78c8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#7f6aa6" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1200" fill="url(#bg)"/>
+  <path d="M92 0c36 184 104 320 204 406 102 88 112 184 30 290-76 98-66 212 30 342 32 43 58 98 76 162H0V0z" fill="#fffaf5" opacity=".58"/>
+  <g filter="url(#shadow)" transform="translate(142 220)">
+    <path d="M118 138c158 102 326 102 484 0" fill="none" stroke="#c49659" stroke-width="14" stroke-linecap="round"/>
+    <path d="M118 138c158 162 326 162 484 0" fill="none" stroke="#d9aa6b" stroke-width="7" stroke-linecap="round"/>
+    <polygon points="360,314 438,398 392,520 286,520 240,398" fill="url(#gem)"/>
+    <polygon points="360,314 392,520 438,398" fill="#f5efff" opacity=".36"/>
+    <circle cx="176" cy="164" r="28" fill="#fffaf5"/>
+    <circle cx="252" cy="202" r="24" fill="#f6d3df"/>
+    <circle cx="468" cy="202" r="24" fill="#f6d3df"/>
+    <circle cx="544" cy="164" r="28" fill="#fffaf5"/>
+    <rect x="172" y="632" width="376" height="150" rx="75" fill="#fffdfb" opacity=".7"/>
+    <circle cx="266" cy="708" r="58" fill="none" stroke="#c49659" stroke-width="14"/>
+    <circle cx="454" cy="708" r="58" fill="none" stroke="#c49659" stroke-width="14"/>
+  </g>
+  <circle cx="684" cy="988" r="48" fill="#fffaf5" opacity=".48"/>
+</svg>

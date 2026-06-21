@@ -1,0 +1,10 @@
+[
+  {
+    "id": "f9a6ec96-7227-4c94-8d97-ded5cc71cefc",
+    "email": "admin@lumiere.local",
+    "password": "f8db1e45a3a29cd49825f569d45b05c8f5667c316e0511ad7979a23153f9f1e1873fade0b97f3f5f2cdaf52a0466ce3ed8cc38ab17ae6ad4e36d58114f3dfe99",
+    "salt": "fa7abf898710492d0b61b616cefc60c8",
+    "role": "admin",
+    "createdAt": "2026-06-18T18:39:02.396Z"
+  }
+]

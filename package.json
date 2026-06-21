@@ -1,0 +1,19 @@
+{
+  "name": "premium-pinterest-blog",
+  "version": "1.0.0",
+  "description": "Suzi's World, a soft luxury lifestyle blog for jewelry, dresses, and home decor inspiration.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "lifestyle",
+    "cms",
+    "blog",
+    "jewelry",
+    "fashion",
+    "decor"
+  ],
+  "license": "MIT"
+}
